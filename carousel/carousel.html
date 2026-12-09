@@ -1,0 +1,155 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=Space+Mono:wght@400;700&display=swap"><style>
+@page{size:1080px 1350px;margin:0}*{box-sizing:border-box;margin:0}
+body{font-family:"DM Sans",sans-serif}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always}
+.red{background:radial-gradient(120% 90% at 20% 10%,#F2202A 0%,#D7141A 45%,#9E0A10 100%);color:#fff}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.16) 2.2px,transparent 2.6px);background-size:26px 26px;
+ -webkit-mask-image:linear-gradient(135deg,transparent 35%,#000 100%)}
+.pill{display:inline-block;border:2px solid currentColor;border-radius:999px;padding:9px 18px;font:700 17px "Space Mono";letter-spacing:.08em}
+.h{font-family:"Bricolage Grotesque";font-weight:800;letter-spacing:-.035em;line-height:.92}
+.anton{font-family:Anton;letter-spacing:.005em}
+.mono{font-family:"Space Mono"}
+/* cover */
+.c-top{position:absolute;left:64px;top:64px;right:64px;display:flex;justify-content:space-between;align-items:center}
+.c-title{position:absolute;left:64px;top:150px;font-size:116px}
+.c-title .o{color:transparent;-webkit-text-stroke:3px #fff;position:relative}
+.c-title .o:after{content:"";position:absolute;left:-6px;right:-6px;top:52%;height:12px;background:#fff;transform:rotate(-4deg);border-radius:6px}
+.c-sub{position:absolute;left:64px;top:540px;width:440px;font-size:27px;line-height:1.4;color:#FFE4E5}
+.receipt{position:absolute;right:80px;top:560px;width:430px;background:#fff;color:#1A1A1A;padding:38px 36px 70px;transform:rotate(4deg);
+ box-shadow:0 40px 60px rgba(60,0,0,.45),0 6px 12px rgba(0,0,0,.2);
+ -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/30px 100%}
+.receipt .t{text-align:center;font:700 22px "Space Mono";letter-spacing:.1em}
+.receipt .s{text-align:center;font:400 15px "Space Mono";color:#777;margin:6px 0 18px}
+.rl{display:flex;justify-content:space-between;font:400 22px "Space Mono";padding:9px 0}
+.rl b{font-weight:700}.dash{border-top:3px dashed #222;margin:12px 0}
+.rl.big{font-size:30px;font-weight:700;color:#D7141A}
+.barcode{height:62px;margin:22px 0 8px;background:repeating-linear-gradient(90deg,#111 0 3px,#fff 3px 5px,#111 5px 6px,#fff 6px 10px,#111 10px 14px,#fff 14px 16px)}
+.burst{position:absolute;left:110px;top:800px;width:300px;height:300px;background:#fff;transform:rotate(-12deg);
+ clip-path:polygon(50% 0%,58% 13%,72% 5%,74% 21%,90% 18%,85% 33%,100% 38%,89% 50%,100% 62%,85% 67%,90% 82%,74% 79%,72% 95%,58% 87%,50% 100%,42% 87%,28% 95%,26% 79%,10% 82%,15% 67%,0% 62%,11% 50%,0% 38%,15% 33%,10% 18%,26% 21%,28% 5%,42% 13%);
+ display:flex;flex-direction:column;align-items:center;justify-content:center;color:#B00D13;filter:drop-shadow(0 10px 18px rgba(0,0,0,.35))}
+.burst .n{font-family:Anton;font-size:96px;line-height:1}.burst .l{font:700 18px "Space Mono";letter-spacing:.08em}
+.c-foot{position:absolute;left:64px;right:64px;bottom:54px;display:flex;justify-content:space-between;align-items:center;font:400 15px "Space Mono";color:#FFD3D5}
+.swipe{background:#fff;color:#D7141A;font:700 24px "Bricolage Grotesque";padding:16px 28px;border-radius:999px;box-shadow:0 10px 20px rgba(0,0,0,.25)}
+.bag{position:absolute;left:70px;top:1050px;opacity:.9}
+/* inner */
+.light{background:#FFF5F4;color:#1A1A1A}
+.corner{position:absolute;right:-170px;top:-170px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle at 30% 70%,#F2202A,#B00D13)}
+.corner .dots{-webkit-mask-image:none;border-radius:50%}
+.i-top{position:absolute;left:64px;top:64px;color:#D7141A}
+.i-pg{position:absolute;right:70px;top:80px;color:#fff;font:700 22px "Space Mono"}
+.i-title{position:absolute;left:64px;top:150px;width:900px;font-size:80px}
+.i-title .r{color:#D7141A}
+.mega{position:absolute;left:58px;top:330px;font-family:Anton;font-size:220px;color:#D7141A;line-height:1;text-shadow:10px 10px 0 #FFD5D6}
+.mega-l{position:absolute;left:545px;top:375px;width:470px;font-size:30px;line-height:1.35;color:#333}
+.mega-l b{color:#D7141A}
+.chart{position:absolute;left:64px;right:64px;bottom:200px;height:500px;display:flex;align-items:flex-end;gap:26px}
+.col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.tag{width:100%;border-radius:26px 26px 10px 10px;position:relative;display:flex;justify-content:center;padding-top:26px;
+ box-shadow:inset -14px 0 0 rgba(0,0,0,.12),0 18px 30px rgba(150,0,0,.18)}
+.tag:before{content:"";width:26px;height:26px;border-radius:50%;background:#FFF5F4;box-shadow:inset 0 3px 4px rgba(0,0,0,.25)}
+.tag.hot{background:linear-gradient(180deg,#F2202A,#B00D13)}.tag.cold{background:linear-gradient(180deg,#FFC9CB,#F49CA0)}
+.val{font-family:Anton;font-size:56px;margin-bottom:14px;color:#1A1A1A}.hotv{color:#D7141A}
+.day{font:700 26px "Bricolage Grotesque";margin-top:16px;letter-spacing:.02em}
+.note{position:absolute;left:64px;right:64px;bottom:70px;display:flex;align-items:center;gap:22px;background:#1A1A1A;color:#fff;border-radius:22px;padding:24px 30px;font-size:24px;line-height:1.35}
+.note .ic{flex:none;width:64px;height:64px;border-radius:50%;background:#D7141A;display:flex;align-items:center;justify-content:center}
+.src{position:absolute;left:64px;bottom:28px;font:400 14px "Space Mono";color:#999}
+
+.ttl{position:absolute;left:64px;top:150px;width:800px;font-size:78px}.ttl .r{color:#D7141A}
+.lead{position:absolute;left:64px;top:340px;width:900px;font-size:29px;line-height:1.4;color:#333}.lead b{color:#D7141A}
+.cal{position:absolute;left:64px;right:64px;top:520px;display:flex;gap:12px;align-items:flex-end}
+.wk{flex:1;text-align:center}.wk small{display:block;font:700 16px "Space Mono";color:#888;margin-bottom:10px}
+.tile{height:150px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:48px;box-shadow:0 14px 24px rgba(150,0,0,.15)}
+.tile.p{background:linear-gradient(180deg,#FFC9CB,#F49CA0);color:#8A0B0F}.tile.o{background:#fff;color:#C9C9C9;border:2px dashed #E3B5B7;box-shadow:none}
+.tile.t{background:linear-gradient(180deg,#F2202A,#B00D13);color:#fff;height:190px}
+.wk.x{flex:1.35}.wk.x small{color:#D7141A}
+.brace{position:absolute;left:0;right:0;top:770px;display:flex;justify-content:center}
+.logic{position:absolute;left:64px;right:64px;top:820px;display:flex;gap:24px}
+.lg{flex:1;background:#fff;border-radius:24px;padding:30px;box-shadow:0 18px 34px rgba(150,0,0,.12);font-size:25px;line-height:1.4}
+.lg .k{font-family:Anton;font-size:64px;color:#D7141A;line-height:1;margin-bottom:10px}
+.chk{position:absolute;left:64px;right:64px;bottom:90px;display:flex;gap:14px;flex-wrap:wrap}
+.chip{background:#1A1A1A;color:#fff;border-radius:999px;padding:12px 20px;font:700 18px "Space Mono"}
+.rcpts{position:absolute;left:40px;right:40px;top:420px;display:flex;gap:40px;justify-content:center}
+.rc{width:450px;background:#fff;color:#1A1A1A;padding:34px 32px 66px;box-shadow:0 30px 50px rgba(120,0,0,.25),0 4px 10px rgba(0,0,0,.12);
+ -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/30px 100%}
+.rc:nth-child(1){transform:rotate(-3deg)}.rc:nth-child(2){transform:rotate(3deg);margin-top:30px}
+.rc .rl{font:400 27px "Space Mono";padding:12px 0;display:flex;justify-content:space-between}.rc .rl b{font-weight:700}.rc .rl.big{font-size:34px;font-weight:700;color:#D7141A}.rc .t{text-align:center;font:700 28px "Space Mono";letter-spacing:.08em}.rc .s{text-align:center;font:400 16px "Space Mono";color:#777;margin:8px 0 16px}.rc .dash{border-top:3px dashed #222;margin:14px 0}
+.stamp{position:absolute;left:330px;top:1000px;transform:rotate(-10deg);border:7px solid #D7141A;color:#D7141A;border-radius:18px;padding:10px 26px;
+ font-family:Anton;font-size:70px;letter-spacing:.04em;background:rgba(255,245,244,.9);box-shadow:0 0 0 4px rgba(255,245,244,.9)}
+.ci{position:absolute;left:64px;right:64px;bottom:70px;font-size:21px;line-height:1.45;color:#555}
+.ci b{color:#1A1A1A}
+.f-title{position:absolute;left:64px;top:150px;font-size:88px;width:950px}
+.stk{position:absolute;left:64px;right:64px;top:360px;display:flex;gap:16px;flex-wrap:wrap}
+.st{background:#fff;color:#B00D13;border-radius:16px;padding:16px 22px;font:700 21px "Space Mono";box-shadow:0 10px 18px rgba(0,0,0,.25)}
+.st:nth-child(1){transform:rotate(-2deg)}.st:nth-child(2){transform:rotate(1.5deg)}.st:nth-child(3){transform:rotate(-1deg)}
+.tks{position:absolute;left:64px;right:64px;top:540px}
+.tk{display:flex;gap:26px;align-items:center;margin-bottom:34px}
+.tk .n{flex:none;width:96px;height:96px;border-radius:50%;background:#fff;color:#D7141A;font-family:Anton;font-size:52px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 18px rgba(0,0,0,.25)}
+.tk .tx{font:800 38px "Bricolage Grotesque";letter-spacing:-.02em;line-height:1.1}.tk .tx span{display:block;font:400 22px "DM Sans";color:#FFE0E1;margin-top:6px;letter-spacing:0}
+.cta{position:absolute;left:64px;right:64px;bottom:120px;background:#fff;color:#1A1A1A;border-radius:28px;padding:30px 34px;box-shadow:0 24px 40px rgba(0,0,0,.3)}
+.cta .q{font:800 38px "Bricolage Grotesque";letter-spacing:-.02em;line-height:1.1}.cta .g{margin-top:14px;font:700 20px "Space Mono";color:#D7141A}
+</style></head><body><section class="red"><div class="dots"></div>
+ <div class="c-top"><span class="pill">DATA STORY · FMCG RETAIL</span><span class="pill">01/05</span></div>
+ <div class="c-title h">Promo sales:<br>new or<br><span class="o">borrowed?</span></div>
+ <p class="c-sub">I tested it on 1,017,209 store-days from 1,115 German drugstores.</p>
+ <svg class="bag" width="120" height="130" viewBox="0 0 120 130" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" opacity=".35"><path d="M14 40h92l-8 82H22z"/><path d="M40 40V28a20 20 0 0 1 40 0v12"/><circle cx="42" cy="58" r="3" fill="#fff"/><circle cx="78" cy="58" r="3" fill="#fff"/></svg>
+ <div class="receipt"><div class="t">DRUGSTORE DE</div><div class="s">1,115 STORES · 2013–2015</div><div class="dash"></div>
+  <div class="rl"><span>NORMAL DAY</span><b>100</b></div><div class="rl"><span>PROMO DAY</span><b>139</b></div>
+  <div class="rl"><span>  more shoppers</span><span>+20%</span></div><div class="rl"><span>  bigger basket</span><span>+16%</span></div>
+  <div class="dash"></div><div class="rl big"><span>UPLIFT</span><span>+39%</span></div>
+  <div class="barcode"></div><div class="s" style="margin:0">INDEX · NORMAL DAY = 100</div></div>
+ <div class="burst"><div class="n">+39%</div><div class="l">PROMO DAY</div></div>
+ <div class="c-foot"><span>Data: Rossmann Store Sales (public Kaggle) · Alpay Korkut</span><span class="swipe">Swipe →</span></div>
+</section>
+<section class="light"><div class="corner"><div class="dots"></div></div>
+ <div class="i-top pill">HOW I TESTED IT</div><div class="i-pg">02/05</div>
+ <div class="ttl h">Every normal week <span class="r">follows a promo</span></div>
+ <p class="lead">Promos run chain-wide, almost every other week. So there is no clean week to compare with. But <b>11 times</b>, the chain ran two promo weeks in a row.</p>
+ <div class="cal">
+  <div class="wk"><small>W1</small><div class="tile p">P</div></div><div class="wk"><small>W2</small><div class="tile o">–</div></div>
+  <div class="wk"><small>W3</small><div class="tile p">P</div></div><div class="wk"><small>W4</small><div class="tile o">–</div></div>
+  <div class="wk x"><small>TEST</small><div class="tile t">P1</div></div><div class="wk x"><small>TEST</small><div class="tile t">P2</div></div>
+  <div class="wk"><small>W7</small><div class="tile o">?</div></div><div class="wk"><small>W8</small><div class="tile p">P</div></div>
+ </div>
+ <div class="logic"><div class="lg"><div class="k">IF</div>promos only <b>borrow</b> sales from later weeks…</div>
+  <div class="lg"><div class="k">THEN</div>week 2 should <b>fade</b> and the week after should <b>dip</b> harder.</div></div>
+ <div class="chk"><span class="chip">1,115 stores</span><span class="chip">each store vs. itself</span><span class="chip">holidays removed</span><span class="chip">180 stores with 2014 gap handled</span></div>
+ <div class="src">Rossmann Store Sales (public Kaggle dataset) · 2013–2015</div></section><section class="light">
+ <div class="corner"><div class="dots"></div></div>
+ <div class="i-top pill">FINDING 02 · DAY BY DAY</div><div class="i-pg">03/05</div>
+ <div class="i-title h">Monday &amp; Tuesday do<br>the <span class="r">heavy lifting</span></div>
+ <div class="mega">56%</div>
+ <div class="mega-l">of the whole week's promo uplift comes in the <b>first two days</b>. Then it fades.</div>
+ <div class="chart">
+  <div class="col"><div class="val hotv">+64%</div><div class="tag hot" style="height:100%"></div><div class="day">MON</div></div>
+  <div class="col"><div class="val hotv">+46%</div><div class="tag hot" style="height:71.8%"></div><div class="day">TUE</div></div>
+  <div class="col"><div class="val">+36%</div><div class="tag cold" style="height:55.9%"></div><div class="day">WED</div></div>
+  <div class="col"><div class="val">+31%</div><div class="tag cold" style="height:48.6%"></div><div class="day">THU</div></div>
+  <div class="col"><div class="val">+21%</div><div class="tag cold" style="height:33.5%"></div><div class="day">FRI</div></div>
+ </div>
+ <div class="note"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M3 4h2l2.4 11h11L21 8H6.2"/><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg></div>
+  <div><b>So what?</b> Stock, staff and ads should peak on Monday, not spread evenly across the week.</div></div>
+ <div class="src">Sales lift vs. same store, weekday and month without promo · Rossmann Store Sales (Kaggle)</div>
+</section><section class="light"><div class="corner"><div class="dots"></div></div>
+ <div class="i-top pill">FINDING 03 · THE WEEK AFTER</div><div class="i-pg">04/05</div>
+ <div class="ttl h" style="font-size:72px;width:900px">Week 2 still sells.<br>The week after <span class="r">barely dips.</span></div>
+ <div class="rcpts">
+  <div class="rc"><div class="t">1-WEEK PROMO</div><div class="s">44 WEEKS · VS. NORMAL LEVEL</div><div class="dash"></div>
+   <div class="rl"><span>PROMO WEEK</span><b>+39%</b></div><div class="rl"><span>&nbsp;</span><span>&nbsp;</span></div>
+   <div class="dash"></div><div class="rl big"><span>WEEK AFTER</span><span>+0.4%</span></div></div>
+  <div class="rc"><div class="t">2-WEEK PROMO</div><div class="s">11 EVENTS · VS. NORMAL LEVEL</div><div class="dash"></div>
+   <div class="rl"><span>PROMO WEEK 1</span><b>+42%</b></div><div class="rl"><span>PROMO WEEK 2</span><b>+37%</b></div>
+   <div class="dash"></div><div class="rl big"><span>WEEK AFTER</span><span>−0.6%</span></div></div>
+ </div>
+ <div class="stamp">NO HANGOVER</div>
+ <p class="ci">Difference in the week after: <b>−1 point</b> (95% CI −4 to +2). Even in the worst case, the dip gives back only <b>~11%</b> of the extra week's +37%. Week 2 vs. a normal promo week: within noise (95% CI −6 to +1).</p>
+ <div class="src">Mon–Fri sales vs. each store's own non-promo weeks (±8 weeks), December excluded</div></section><section class="red"><div class="dots"></div>
+ <div class="c-top"><span class="pill">SO WHAT?</span><span class="pill">05/05</span></div>
+ <div class="f-title h">3 things I'd do in a promo review</div>
+ <div class="stk"><span class="st">REVENUE, NOT MARGIN</span><span class="st">NOT A RANDOMIZED TEST</span><span class="st">11 DOUBLE-PROMO EVENTS</span></div>
+ <div class="tks">
+  <div class="tk"><div class="n">1</div><div class="tx">Check the week after<span>Judge a promo on the full cycle, not just promo days.</span></div></div>
+  <div class="tk"><div class="n">2</div><div class="tx">Split traffic vs. basket<span>+20% shoppers and +16% basket need different levers.</span></div></div>
+  <div class="tk"><div class="n">3</div><div class="tx">Front-load Monday<span>Stock, staff and ads peak at launch.</span></div></div>
+ </div>
+ <div class="cta"><div class="q">How does your team check if a promo was really incremental?</div><div class="g">Code on GitHub → link in comments</div></div>
+ <div class="c-foot"><span>Data: Rossmann Store Sales (public Kaggle) · Alpay Korkut</span><span></span></div></section></body></html>

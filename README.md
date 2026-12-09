@@ -3,7 +3,7 @@
 Do retail promotions create incremental sales, or do they just pull next week's sales forward?
 Analysis of the public Kaggle dataset **Rossmann Store Sales** (1,017,209 store-days, 1,115 German drugstores, Jan 2013 – Jul 2015).
 
-![Carousel cover](assets/page_1.png)
+<img src="assets/carousel_1.png" width="60%">
 
 ## Key results
 | Question | Result |
@@ -30,23 +30,23 @@ The 11 times the chain ran **two promo weeks back-to-back** serve as a natural e
 - Small sample: 11 double-promo events, 7–8 usable per comparison.
 
 ## Visuals
-<img src="assets/page_5.png" width="45%"> <img src="assets/page_6.png" width="45%">
+<img src="assets/carousel_2.png" width="32%"> <img src="assets/carousel_3.png" width="32%"> <img src="assets/carousel_4.png" width="32%">
 
-Full LinkedIn carousel: [assets/rossmann_promo_carousel.pdf](assets/rossmann_promo_carousel.pdf)
+Full 5-page LinkedIn carousel: [assets/rossmann_promo_carousel.pdf](assets/rossmann_promo_carousel.pdf)
 
 ## Run
 ```bash
 pip install -r requirements.txt
 # put train.csv and store.csv from https://www.kaggle.com/c/rossmann-store-sales/data in ./data
 python analysis.py data output      # writes output/results.json, output/weekly_lift.csv
-python carousel.py output           # LinkedIn carousel PNGs + PDF
+# carousel: open carousel/carousel.html in Chrome and print to PDF (1080x1350 pages)
 ```
 Or open `rossmann_promo_analysis.ipynb`.
 
 ## Repo
 - `analysis.py`: full analysis, writes `results.json` and `weekly_lift.csv`
 - `rossmann_promo_analysis.ipynb`: same analysis as a notebook, with outputs
-- `carousel.py`: builds the carousel from the results
+- `carousel/carousel.html`: the LinkedIn carousel in HTML/CSS (numbers from `results/results.json`; fonts: Bricolage Grotesque, Anton, Space Mono, DM Sans from Google Fonts)
 - `results/`: outputs from the run used in the post
 
 Data is not included (Kaggle terms). Not affiliated with Rossmann.
