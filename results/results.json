@@ -1,0 +1,94 @@
+{
+  "checks": {
+    "rows": 1017209,
+    "stores": 1115,
+    "date_min": "2013-01-01",
+    "date_max": "2015-07-31",
+    "stores_with_gap": 180,
+    "open_days_zero_sales": 54,
+    "weeks_by_type": {
+      "promo_single": 50,
+      "off_after_single": 49,
+      "promo_1st_of_double": 11,
+      "promo_2nd_week": 11,
+      "off_after_double": 11,
+      "off_other": 3
+    }
+  },
+  "results": {
+    "promo_day_sales_lift": 0.3943751695455231,
+    "promo_day_customer_lift": 0.20115012108156294,
+    "basket_promo": 9.71080664378855,
+    "basket_off": 8.376873201980409,
+    "by_weekday": {
+      "1": {
+        "lift": 0.6367,
+        "cust_lift": 0.312,
+        "share_of_extra": 0.3294
+      },
+      "2": {
+        "lift": 0.4572,
+        "cust_lift": 0.2263,
+        "share_of_extra": 0.2284
+      },
+      "3": {
+        "lift": 0.3558,
+        "cust_lift": 0.1795,
+        "share_of_extra": 0.1768
+      },
+      "4": {
+        "lift": 0.3093,
+        "cust_lift": 0.1683,
+        "share_of_extra": 0.1525
+      },
+      "5": {
+        "lift": 0.2135,
+        "cust_lift": 0.116,
+        "share_of_extra": 0.1129
+      }
+    },
+    "basket_lift": 0.15924001827946732,
+    "week_types": {
+      "off_after_double": {
+        "weeks": 7,
+        "mean_lift": -0.0062,
+        "median_lift": 0.0123
+      },
+      "off_after_single": {
+        "weeks": 39,
+        "mean_lift": 0.0036,
+        "median_lift": 0.0083
+      },
+      "promo_1st_of_double": {
+        "weeks": 7,
+        "mean_lift": 0.4161,
+        "median_lift": 0.4139
+      },
+      "promo_2nd_week": {
+        "weeks": 8,
+        "mean_lift": 0.3665,
+        "median_lift": 0.3616
+      },
+      "promo_single": {
+        "weeks": 44,
+        "mean_lift": 0.3914,
+        "median_lift": 0.3925
+      }
+    },
+    "hangover_extra": {
+      "diff": -0.009829948636009164,
+      "ci95": [
+        -0.040779129922606655,
+        0.018303937431458053
+      ]
+    },
+    "second_week_vs_single": {
+      "diff": -0.024903966070410066,
+      "ci95": [
+        -0.057834765722233124,
+        0.009111798429205164
+      ]
+    },
+    "share_of_2nd_week_gain_given_back": 0.026821142253776707
+  }
+}
